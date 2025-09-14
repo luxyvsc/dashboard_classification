@@ -1,0 +1,25 @@
+# Ignorar arquivos Python compilados
+__pycache__/
+*.pyc
+
+# Ignorar arquivos de modelo e dados
+*.pkl
+
+# Ignorar arquivos de ambiente virtual
+venv/
+.env/
+
+# Ignorar arquivos de configuração do sistema
+*.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de log
+debug.log
+*.log
+
+# Ignorar arquivos temporários
+*.tmp
+*.swp
+
+# Ignorar arquivos de build do Docker
+docker-build/
